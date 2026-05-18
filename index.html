@@ -4,290 +4,289 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Keira Natalie Beauty & Hair Studio | Appointment Request</title>
+  <title>Ironstack Digital | Simple digital solutions for modern businesses.</title>
   <meta 
     name="description" 
-    content="Request your hair, beauty, nails, brows, lashes, facial, or makeup appointment at Keira Natalie Beauty & Hair Studio in Malta."
+    content="Simple booking websites for barbershops, salons, tattoo studios, and local service businesses in Malta."
   />
-  <link rel="icon" type="image/png" href="favicon.png">
+
   <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/isd.png">
+  <link rel="apple-touch-icon" href="images/isd.png">
+  <meta name="theme-color" content="#030711">
+  
 </head>
 
 <body>
-
-  <nav class="nav">
-  <a href="#" class="logo">
-    Keira Natalie
-    <span>Beauty & Hair Studio</span>
-  </a>
-
-  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-    ☰
-  </button>
-
-  <div class="nav-links" id="navLinks">
-  <a href="#services">Services</a>
-  <a href="#experience">Experience</a>
-  <a href="#booking">Book</a>
-  <a href="#contact">Contact</a>
-  <a href="login.html" class="portal-link">Staff Portal</a>
-  </div>
-
-</nav>
-
-  <section class="hero">
-    <div class="hero-inner">
-      <div class="hero-spacer"></div>
-
-      <div class="hero-content">
-        <p class="hero-label">Beauty & Hair Studio in Malta</p>
-
-        <h1>Glow with confidence.</h1>
-
-        <p class="hero-text">
-          Hair, nails, brows, lashes, facials, and beauty treatments made simple.
-          Request your appointment online and we’ll contact you to confirm.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#booking" class="btn">Request Appointment</a>
-          <a href="#services" class="btn btn-secondary">View Services</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services" class="services reveal">
-    <p class="section-label">Our Treatments</p>
-    <h2>Beauty and hair services designed around you.</h2>
-
-    <div class="services-grid">
-      <div class="service-card" onclick="scrollToBooking('Haircut & Styling')">
-        <span class="service-icon">
-          <img src="images/scissor-and-comb-svgrepo-com.svg" alt="Scissors Icon">
-        </span>
-        <h3>Haircut & Styling</h3>
-        <p>Fresh cuts, blow-dries, styling, and everyday hair refreshes.</p>
-        <strong>From €15</strong>
-      </div>
-
-      <div class="service-card" onclick="scrollToBooking('Hair Color')">
-        <span class="service-icon">
-          <img src="images/hair-dye-svgrepo-com.svg" alt="Hair Dye">
-        </span>
-        <h3>Hair Color</h3>
-        <p>Full color, highlights, root touch-up, toner, and color refresh.</p>
-        <strong>From €40</strong>
-      </div>
-
-      <div class="service-card" onclick="scrollToBooking('Hair Treatment')">
-        <span class="service-icon">✨</span>
-        <h3>Hair Treatment</h3>
-        <p>Repair, smooth, hydrate, and restore shine to tired hair.</p>
-        <strong>From €25</strong>
-      </div>
-
-      <div class="service-card" onclick="scrollToBooking('Nails')">
-        <span class="service-icon">💅</span>
-        <h3>Nails</h3>
-        <p>Manicure, gel polish, nail care, and clean finishing touches.</p>
-        <strong>From €20</strong>
-      </div>
-
-      <div class="service-card" onclick="scrollToBooking('Brows & Lashes')">
-        <span class="service-icon">👁️</span>
-        <h3>Brows & Lashes</h3>
-        <p>Brow shaping, tinting, lash lift, and beauty-enhancing details.</p>
-        <strong>From €18</strong>
-      </div>
-
-      <div class="service-card" onclick="scrollToBooking('Facial Treatment')">
-        <span class="service-icon">🌸</span>
-        <h3>Facial Treatment</h3>
-        <p>Relaxing facial care for a fresh, glowing, and polished look.</p>
-        <strong>From €30</strong>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" class="experience reveal">
-    <div class="experience-card">
-      <p class="section-label">The Experience</p>
-      <h2>A calm beauty space for everyday confidence.</h2>
-      <p>
-        Whether you are visiting for a fresh haircut, a beauty treatment, or a full glow-up,
-        our goal is to make your appointment simple, relaxing, and personal.
-      </p>
-
-      <div class="stats">
-        <div>
-          <strong>6+</strong>
-          <span>Beauty Categories</span>
-        </div>
-
-        <div>
-          <strong>Online</strong>
-          <span>Easy Requests</span>
-        </div>
-
-        <div>
-          <strong>Malta</strong>
-          <span>Local Studio</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="why-us reveal">
-    <p class="section-label">Why Book Online</p>
-    <h2>Simple requests. Less waiting. Easier planning.</h2>
-    <p>
-      No need to call during busy hours. Send your preferred service, date, and time,
-      then we’ll review availability and confirm your appointment.
-    </p>
-  </section>
-
-  <section class="how-it-works reveal">
-    <p class="section-label">How It Works</p>
-    <h2>Your appointment request in three simple steps.</h2>
-
-    <div class="steps">
-      <div class="step">
-        <span>01</span>
-        <h3>Submit Request</h3>
-        <p>Choose your preferred beauty or hair service, date, and time.</p>
-      </div>
-
-      <div class="step">
-        <span>02</span>
-        <h3>We Check Availability</h3>
-        <p>Our team reviews your request and checks the schedule.</p>
-      </div>
-
-      <div class="step">
-        <span>03</span>
-        <h3>We Confirm</h3>
-        <p>We contact you by phone or WhatsApp to confirm your appointment.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="booking" class="booking reveal">
-    <div class="booking-header">
-      <p class="section-label">Book Online</p>
-      <h2>Request an Appointment</h2>
-      <p>
-        Choose your preferred service, date, and time.
-        Our team will review your request and contact you to confirm your booking.
-      </p>
-    </div>
-
-    <form action="https://formspree.io/f/myklvygy" method="POST" class="booking-form">
-      <input type="hidden" name="_subject" value="New Booking Request - Keira Natalie Beauty & Hair Studio">
-      <input type="hidden" name="_template" value="table">
-
-      <label>
-        Full Name
-        <input 
-          type="text" 
-          name="Customer Name" 
-          placeholder="Enter your full name" 
-          pattern="[A-Za-zÀ-ÿ\s'-]+" 
-          title="Only letters are allowed"
-          required
-        >
-      </label>
-
-      <label>
-        Phone Number
-        <input 
-          type="tel" 
-          name="Phone Number" 
-          placeholder="+356 99123456" 
-          pattern="[\+0-9\s]+" 
-          title="Enter a valid phone number"
-          required
-        >
-      </label>
-
-      <label>
-        Service
-        <select name="Service" id="serviceSelect" required>
-          <option value="">Choose a service</option>
-          <option>Haircut & Styling</option>
-          <option>Hair Color</option>
-          <option>Hair Treatment</option>
-          <option>Nails</option>
-          <option>Brows & Lashes</option>
-          <option>Facial Treatment</option>
-          <option>Makeup</option>
-          <option>Other Beauty Service</option>
-        </select>
-      </label>
-
-      <label>
-        Preferred Date
-        <input type="date" name="Preferred Date" id="dateInput" required>
-        <p id="day-display" class="day-display"></p>
-      </label>
-
-      <label>
-        Preferred Time
-        <select name="Preferred Time" id="timeInput" required>
-          <option value="">Select time</option>
-        </select>
-      </label>
-
-      <label>
-        Notes / Special Request
-        <textarea 
-          name="Notes" 
-          placeholder="Preferred stylist, beauty treatment details, inspiration, or any special request..."
-        ></textarea>
-      </label>
-
-      <button type="submit" class="btn">Submit Request</button>
-
-      <p class="note">
-        *This is a booking request. Your appointment is confirmed after we contact you.
-      </p>
-    </form>
-
-    <p id="success-message" style="display:none;">
-      ✅ Booking request sent! We’ll contact you shortly.
-    </p>
-
-    <a href="https://wa.me/3561234567" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-      Message us on WhatsApp
+  <header class="navbar">
+  <div class="nav-container">
+    <a href="#" class="logo">
+      <span>Ironstack</span> Digital
     </a>
-  </section>
 
-  <section class="contact reveal" id="contact">
-    <p class="section-label">Contact</p>
-    <h2>Visit or message the studio.</h2>
+    <nav class="nav-links">
+      <a href="javascript:void(0)" onclick="scrollToSection('#demos')">Projects</a>
+      <a href="javascript:void(0)" onclick="scrollToSection('#pricing')">Pricing</a>
+      <a href="javascript:void(0)" onclick="scrollToSection('#contact')">Contact</a>
+    </nav>
 
-    <div class="contact-grid">
-      <div>
-        <h3>Location</h3>
-        <p>📍 Malta</p>
-      </div>
+    <a href="javascript:void(0)" 
+       class="nav-btn"
+       onclick="scrollToSection('#contact')">
+      Get Started
+    </a>
+  </div>
+</header>
 
-      <div>
-        <h3>Phone</h3>
-        <p>📞 +356 12345678</p>
-      </div>
+  <main>
+    <section class="hero">
+  <div class="hero-content reveal hero-reveal">
+    <p class="eyebrow">Digital solutions for modern businesses</p>
 
-      <div>
-        <h3>Opening Hours</h3>
-        <p>Monday - Saturday<br>9:00 - 18:00</p>
-      </div>
+    <h1>Websites, systems, and app concepts built for the future.</h1>
+
+    <p>
+      Ironstack Digital builds clean, modern digital experiences for local businesses,
+      startups, and ideas. From websites and booking systems to dashboards,
+      business tools, and app prototypes.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="javascript:void(0)" 
+         class="btn"
+         onclick="scrollToSection('#demos')">
+        View Projects
+      </a>
+
+      <a href="javascript:void(0)" 
+         class="btn secondary"
+         onclick="scrollToSection('#contact')">
+        Start a Project
+      </a>
     </div>
-  </section>
+  </div>
+</section>
+
+    <section class="intro reveal">
+      <h2>Make booking easier for your customers</h2>
+      <p>
+        Customers can choose a service, date, and preferred time from their phone.
+        You receive the request by email and confirm the booking by phone or WhatsApp.
+      </p>
+    </section>
+
+    <section id="demos" class="demos reveal">
+      <h2>Live Demo Websites</h2>
+
+      <div class="demo-grid">
+        <article class="demo-card">
+  <span class="tag">Barbershop</span>
+  <h3>Luxury Barbershop Website</h3>
+  <p>
+    Premium dark-themed booking experience for modern barbershops,
+    fades, grooming services, and appointments.
+  </p>
+
+  <a 
+    href="https://barbershop.ironstackdigital.com" 
+    target="_blank" 
+    class="card-btn"
+  >
+    View Demo
+  </a>
+</article>
+
+<article class="demo-card">
+  <span class="tag">Hair & Beauty</span>
+  <h3>Hair & Beauty Studio Website</h3>
+  <p>
+    Elegant beauty studio website designed for hair styling,
+    beauty treatments, nails, skincare, and client bookings.
+  </p>
+
+  <a 
+    href="https://beautysalon.ironstackdigital.com" 
+    target="_blank" 
+    class="card-btn"
+  >
+    View Demo
+  </a>
+</article>
+
+<article class="demo-card">
+  <span class="tag">Tattoo Studio</span>
+  <h3>Tattoo Studio Experience</h3>
+  <p>
+    Cinematic tattoo studio website built for consultations,
+    custom tattoo sessions, flash work, and artist showcases.
+  </p>
+
+  <a 
+    href="https://tattooshop.ironstackdigital.com" 
+    target="_blank" 
+    class="card-btn"
+  >
+    View Demo
+  </a>
+</article>
+
+<article class="demo-card">
+  <span class="tag">Real Estate</span>
+  <h3>Luxury Realty Website</h3>
+  <p>
+    High-end real estate showcase designed for agencies,
+    apartments, penthouses, luxury homes, and property listings.
+  </p>
+
+  <a 
+    href="https://realty.ironstackdigital.com" 
+    target="_blank" 
+    class="card-btn"
+  >
+    View Demo
+  </a>
+</article>
+
+      </div>
+    </section>
+
+    <section class="included reveal">
+      <h2>What’s Included</h2>
+
+      <div class="included-grid">
+        <div class="included-card">
+          <h3>Mobile-Friendly Website</h3>
+          <p>Looks clean and works properly on phones, tablets, and desktops.</p>
+        </div>
+
+        <div class="included-card">
+          <h3>Booking Request Form</h3>
+          <p>Customers can select service, date, time, and send their request.</p>
+        </div>
+
+        <div class="included-card">
+          <h3>Email Notification</h3>
+          <p>You receive booking requests directly by email.</p>
+        </div>
+
+        <div class="included-card">
+          <h3>WhatsApp Button</h3>
+          <p>Customers can contact you quickly through WhatsApp.</p>
+        </div>
+
+        <div class="included-card">
+          <h3>Custom Branding</h3>
+          <p>Business name, colors, services, pricing, and text customized for you.</p>
+        </div>
+
+        <div class="included-card">
+          <h3>Basic Setup Support</h3>
+          <p>Help with setup, testing, and launching your booking page.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing reveal">
+      <h2>Pricing</h2>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="price">€99–€149</p>
+          <p>Basic booking website using a preview/free hosting link.</p>
+          <ul>
+            <li>One-page booking website</li>
+            <li>Booking request form</li>
+            <li>Email notifications</li>
+            <li>WhatsApp button</li>
+          </ul>
+        </div>
+
+        <div class="price-card featured">
+          <div class="badge">Recommended</div>
+          <h3>Professional</h3>
+          <p class="price">€149–€199</p>
+          <p>Booking website connected to your own business domain.</p>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Custom domain setup</li>
+            <li>More professional business link</li>
+            <li>Launch support</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <h3>Maintenance</h3>
+          <p class="price">€20/month</p>
+          <p>Optional monthly support for small changes and updates.</p>
+          <ul>
+            <li>Service updates</li>
+            <li>Opening hour changes</li>
+            <li>Text updates</li>
+            <li>Basic support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <h2>Want one like this for your business?</h2>
+      <p>
+        Send me a message and I’ll show you how your booking page could look.
+      </p>
+
+      <a href="https://wa.me/35679419933" target="_blank" rel="noopener noreferrer" class="btn">
+        Message Me on WhatsApp
+      </a>
+
+    </section>
+  </main>
+
+  <div class="contact-info">
+  <p>
+    Email:
+    <a href="mailto:info@ironstackdigital.com">
+      info@ironstackdigital.com
+    </a>
+  </p>
+
+  <p>
+    WhatsApp:
+    <a href="https://wa.me/35679419933">
+      +356 79419933
+    </a>
+  </p>
+</div>
+
+<form action="https://formspree.io/f/mrejobvg" method="POST" class="contact-form">
+  <label>
+    Your Name
+    <input type="text" name="Name" placeholder="Enter your name" required>
+  </label>
+
+  <label>
+    Business Name
+    <input type="text" name="Business Name" placeholder="Example: MC Barbershop">
+  </label>
+
+  <label>
+    Email Address
+    <input type="email" name="Email" placeholder="you@example.com" required>
+  </label>
+
+  <label>
+    Message
+    <textarea name="Message" rows="5" placeholder="Tell me what you need..." required></textarea>
+  </label>
+
+  <button type="submit" class="btn">Send Inquiry</button>
+</form>
 
   <footer class="footer">
-    <p>© 2026 Keira Natalie Beauty & Hair Studio. All rights reserved.</p>
+    <p>© 2026 Ironstack Digital. All rights reserved.</p>
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
